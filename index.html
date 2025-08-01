@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Programming Contests App JavaScript</title>
+        <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+        
+        <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        />
+        <button class="toggle-btn" id="darkModeToggle" onclick="toggleMode()">🌙 Dark Mode</button>
+        
+        <link rel="stylesheet" href="style.css"/>
+
+<nav class="navbar navbar-expand-lg navbar- bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="" onclick="scrollToTop()">Coding Contests</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact" onclick="contact()">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+        <div class="container">
+                        <h1>Programming Contests</h1>
+                        <p class="intro">The events where participants write computer programs to solve a set of well-defined problems, usually involving algorithms, data structures, and logic, with judging based on factors like the number of problems solved and time taken.</p>
+                        <hr>
+                        <ul class="details">
+                        <p>Problem-solving: Contests present challenges that require contestants to design efficient algorithms and data structures to arrive at solutions.
+                        <br><br>Resource constraints: Solutions are typically judged based on criteria like execution time, memory usage, and number of problems solved.
+                        <br><br>Online judges: Automated systems evaluate submitted solutions against a series of test cases.
+                        <br><br>Skill development: Participation helps in improving problem-solving skills, mastering data structures and algorithms, and writing efficient and optimized code.
+                        <br><br>Career opportunities: Competitive programming skills are highly valued by many tech companies, and strong performance can lead to job offers or internships.
+                        <br><br>Community and learning: Online platforms and forums foster a community of programmers where participants can learn from each other and exchange ideas.</p>
+                        <br><div class="card-container" id="contestCards"></div>
+
+
+        </div>
+
+
+        <script src="test.js"></script>
+
+        <!--
+  This script places a badge on your repl's full-browser view back to your repl's cover
+  page. Try various colors for the theme: dark, light, red, orange, yellow, lime, green,
+  teal, blue, blurple, magenta, pink!
+  -->
+        <!-- Option 1: jQuery and Bootstrap Bundle (includes Popper) -->
+        <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+                integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+                crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+                crossorigin="anonymous"></script>
+</body>
+
+</html>
